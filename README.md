@@ -1,6 +1,6 @@
 # 🇩🇪 Deutsch
 
-## Über das Projekt
+## 📌 Über das Projekt
 
 Dies ist mein erstes selbst programmiertes Spiel, das ich mithilfe von **Scratch 3.29** im Januar 2025 entwickelt habe.
 
@@ -8,26 +8,33 @@ In diesem Spiel kannst du deine Klickgeschwindigkeit unter Beweis stellen und he
 
 Teste deine Fähigkeiten und versuche, deinen persönlichen Rekord zu verbessern.
 
-### Spielfunktionen
+### 🎮 Spielfunktionen
+
 - 5-Sekunden-Countdown.
 - Klicke so schnell wie möglich, bevor die Zeit abläuft.
 - Live-CPS-Anzeige (Klicks pro Sekunde).
 - Anzeige der gesamten Klickanzahl.
 - Anzeige der verbleibenden Zeit.
 
-### Informationen
+### 📋 Projektinformationen
+
 - **Projekt:** Clicks per Second (CPS)
 - **Entwicklungsumgebung:** Scratch 3.29
 - **Entwickelt:** Januar 2025
 - **Programmierer:** Marc
 - **Dateiformat:** `.sb3`
-- **Projektstatus:** Erstes eigenes Scratch-Projekt
+- **Projektstatus:** Abgeschlossen – Erstes eigenes Scratch-Projekt
+
+### 📦 Verfügbare Versionen
+
+- **Scratch-Projekt:** `.sb3` – Originalprojekt zum Öffnen und Bearbeiten in Scratch.
+- **Windows-Version:** Portable `.exe` – ZIP-Download, keine Installation erforderlich.
 
 ---
 
 # 🇬🇧 English
 
-## About the Project
+## 📌 About the Project
 
 This is my first self-programmed game, which I developed using **Scratch 3.29** in January 2025.
 
@@ -35,24 +42,63 @@ In this game, you can put your clicking speed to the test and find out how many 
 
 Test your skills and try to beat your personal record.
 
-### Game Features
+### 🎮 Game Features
+
 - 5-second countdown.
 - Click as fast as possible before time runs out.
-- Live CPS counter (Clicks Per Second).
+- Live CPS display (Clicks Per Second).
 - Total click counter.
 - Remaining time display.
 
-### Information
+### 📋 Project Information
+
 - **Project:** Clicks per Second (CPS)
 - **Development Environment:** Scratch 3.29
 - **Developed:** January 2025
 - **Programmer:** Marc
 - **File Format:** `.sb3`
-- **Project Status:** First personal Scratch project
+- **Project Status:** Completed – First personal Scratch project
+
+### 📦 Available Versions
+
+- **Scratch Project:** `.sb3` – Original project file that can be opened and edited in Scratch.
+- **Windows Version:** Portable `.exe` – ZIP download, no installation required.
 
 ---
 
 *Created with Scratch 3.29 by Marc – January 2025.*
+
+---
+
+## 💻 Download & Installation
+
+### 🇩🇪 Deutsch
+
+Die Windows-Version ist portabel und benötigt keine Installation.
+
+**So startest du das Spiel:**
+
+1. Lade die ZIP-Datei unter [Releases](https://github.com/DevilOfMarc/Clicks-per-Second-Game-by-Marc/releases) herunter.
+2. Entpacke die ZIP-Datei.
+3. Starte die `.exe`-Datei.
+4. Klicke mit der linken Maustaste auf das Spielfeld.
+5. Klicke innerhalb von 5 Sekunden so oft wie möglich!
+
+Eine Installation ist nicht erforderlich.
+
+### 🇬🇧 English
+
+The Windows version is portable and does not require installation.
+
+**How to start the game:**
+
+1. Download the ZIP file from [Releases](https://github.com/DevilOfMarc/Clicks-per-Second-Game-by-Marc/releases).
+2. Extract the ZIP archive.
+3. Run the `.exe` file.
+4. Click on the game area using the left mouse button.
+5. Click as many times as possible within 5 seconds!
+
+No installation is required.
 
 ---
 
