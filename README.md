@@ -4,9 +4,16 @@
 
 Dies ist mein erstes selbst programmiertes Spiel, das ich mithilfe von **Scratch 3.29** im Januar 2025 entwickelt habe.
 
-In diesem Spiel kannst du deine Mausgeschwindigkeit unter Beweis stellen und herausfinden, wie viele Klicks pro Sekunde (CPS – Clicks Per Second) du schaffst!
+In diesem Spiel kannst du deine Klickgeschwindigkeit unter Beweis stellen und herausfinden, wie viele Klicks pro Sekunde (CPS – Clicks Per Second) du schaffst!
 
 Teste deine Fähigkeiten und versuche, deinen persönlichen Rekord zu verbessern.
+
+### Spielfunktionen
+- 5-Sekunden-Countdown.
+- Klicke so schnell wie möglich, bevor die Zeit abläuft.
+- Live-CPS-Anzeige (Klicks pro Sekunde).
+- Anzeige der gesamten Klickanzahl.
+- Anzeige der verbleibenden Zeit.
 
 ### Informationen
 - **Projekt:** Clicks per Second (CPS)
@@ -24,9 +31,16 @@ Teste deine Fähigkeiten und versuche, deinen persönlichen Rekord zu verbessern
 
 This is my first self-programmed game, which I developed using **Scratch 3.29** in January 2025.
 
-In this game, you can put your mouse-clicking speed to the test and find out how many clicks per second (CPS – Clicks Per Second) you can achieve!
+In this game, you can put your clicking speed to the test and find out how many clicks per second (CPS – Clicks Per Second) you can achieve!
 
 Test your skills and try to beat your personal record.
+
+### Game Features
+- 5-second countdown.
+- Click as fast as possible before time runs out.
+- Live CPS counter (Clicks Per Second).
+- Total click counter.
+- Remaining time display.
 
 ### Information
 - **Project:** Clicks per Second (CPS)
