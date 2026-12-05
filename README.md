@@ -1,2 +1,41 @@
-# Clicks per Second Game by Marc
-Mein erstes programmiertes Spiel was ich mithilfe von Scratch 3.0 programiert habe :-D Es handelt sich um Clicks per Second Game (Also Klicks pro Sekunde) da kannst du testen wie viele Klicks du mit deiner Maus schaffst pro Sekunde testet es gerne mal aus :-D
+# 🇩🇪 Deutsch
+
+## Über das Projekt
+
+Dies ist mein erstes selbst programmiertes Spiel, das ich mithilfe von **Scratch 3.29** im Januar 2025 entwickelt habe.
+
+In diesem Spiel kannst du deine Mausgeschwindigkeit unter Beweis stellen und herausfinden, wie viele Klicks pro Sekunde (CPS – Clicks Per Second) du schaffst!
+
+Teste deine Fähigkeiten und versuche, deinen persönlichen Rekord zu verbessern.
+
+### Informationen
+- **Projekt:** Clicks per Second (CPS)
+- **Entwicklungsumgebung:** Scratch 3.29
+- **Entwickelt:** Januar 2025
+- **Programmierer:** Marc
+- **Dateiformat:** `.sb3`
+- **Projektstatus:** Erstes eigenes Scratch-Projekt
+
+---
+
+# 🇬🇧 English
+
+## About the Project
+
+This is my first self-programmed game, which I developed using **Scratch 3.29** in January 2025.
+
+In this game, you can put your mouse-clicking speed to the test and find out how many clicks per second (CPS – Clicks Per Second) you can achieve!
+
+Test your skills and try to beat your personal record.
+
+### Information
+- **Project:** Clicks per Second (CPS)
+- **Development Environment:** Scratch 3.29
+- **Developed:** January 2025
+- **Programmer:** Marc
+- **File Format:** `.sb3`
+- **Project Status:** First personal Scratch project
+
+---
+
+*Created with Scratch 3.29 by Marc – January 2025.*
