@@ -1,5 +1,39 @@
 # 🇩🇪 Deutsch
 
+## 📢 Project Update – December 2026
+
+### 🇩🇪 Deutsch
+
+Es gibt ein neues Update für mein Projekt **Clicks per Second (CPS)**!
+
+Folgende Änderungen wurden vorgenommen:
+
+- **README.md** vollständig überarbeitet und zweisprachig gestaltet (Deutsch und Englisch).
+- Projektbeschreibung und Spielfunktionen ergänzt und verbessert.
+- Download- und Installationsanleitung hinzugefügt.
+- Screenshots für beide Sprachversionen hinzugefügt.
+- GitHub-Projektbeschreibung und Topics aktualisiert.
+- Repository von **Private** auf **Public** umgestellt.
+
+Das Projekt ist jetzt öffentlich auf GitHub verfügbar und kann von jedem angesehen und heruntergeladen werden.
+
+### 🇬🇧 English
+
+There is a new update for my project **Clicks per Second (CPS)**!
+
+The following changes have been made:
+
+- Completely revised **README.md** with German and English descriptions.
+- Improved project description and game features.
+- Added download and installation instructions.
+- Added screenshots for both language versions.
+- Updated GitHub repository description and topics.
+- Changed repository visibility from **Private** to **Public**.
+
+The project is now publicly available on GitHub and can be viewed and downloaded by everyone.
+
+---
+
 ## 📌 Über das Projekt
 
 Dies ist mein erstes selbst programmiertes Spiel, das ich mithilfe von **Scratch 3.29** im Januar 2025 entwickelt habe.
