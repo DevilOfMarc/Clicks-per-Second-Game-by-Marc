@@ -39,3 +39,15 @@ Test your skills and try to beat your personal record.
 ---
 
 *Created with Scratch 3.29 by Marc – January 2025.*
+
+---
+
+## Screenshots
+
+### CPS Test – Deutsch
+
+![CPS Test Deutsch](screenshots/Screenshot%202026-12-05%20114048.png)
+
+### CPS Test – English
+
+![CPS Test English](screenshots/Screenshot%202026-12-05%20114101.png)
